@@ -1,0 +1,10 @@
+<!ELEMENT universite (nom_universite, departement+)>
+<!ELEMENT nom_universite (#PCDATA)>
+<!ELEMENT departement (nom_departement, etudiant+)>
+<!ELEMENT nom_departement (#PCDATA)>
+<!ELEMENT etudiant (nom, prenom, age, moyenne)>
+<!ATTLIST etudiant matricule ID #REQUIRED>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT prenom (#PCDATA)>
+<!ELEMENT age (#PCDATA)>
+<!ELEMENT moyenne (#PCDATA)>

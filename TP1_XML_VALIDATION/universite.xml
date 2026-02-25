@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE universite SYSTEM "universite.dtd">
+
+<universite>
+    <nom_universite>Université Dakar</nom_universite>
+
+    <departement>
+        <nom_departement>Informatique</nom_departement>
+
+        <etudiant matricule="L3001">
+            <nom>Diop</nom>
+            <prenom>Vieux</prenom>
+            <age>23</age>
+            <moyenne>15.5</moyenne>
+        </etudiant>
+
+        <etudiant matricule="L3002">
+            <nom>Fall</nom>
+            <prenom>Aminata</prenom>
+            <age>21</age>
+            <moyenne>17.2</moyenne>
+        </etudiant>
+
+    </departement>
+</universite>

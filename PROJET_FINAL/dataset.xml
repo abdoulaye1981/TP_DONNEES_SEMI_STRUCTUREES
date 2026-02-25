@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<universite>
+  <departement>
+    <nom_departement>Data Science</nom_departement>
+    <etudiant matricule="L3003">
+      <nom>Sow</nom>
+      <prenom>Ali</prenom>
+      <age>24</age>
+      <moyenne>18.2</moyenne>
+    </etudiant>
+  </departement>
+</universite>

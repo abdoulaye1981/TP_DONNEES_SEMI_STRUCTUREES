@@ -1,0 +1,67 @@
+PARTIE 1 : Selection Simple
+
+//etudiant
+//nom
+//departement/etudiant
+//etudiant/nom
+//etudiant/prenom
+
+
+PARTIE 2 : Filtres Simples
+
+//etudiant[moyenne > 15]
+//etudiant[age >= 22]
+//etudiant[nom="Diop"]
+//etudiant[prenom="Aminata"]
+//etudiant[@matricule="L3001"]
+
+
+PARTIE 3 : Fonctions
+
+count(//etudiant)
+sum(//moyenne)
+avg(//moyenne)          
+max(//moyenne)
+min(//moyenne)
+
+
+PARTIE 4 : Positions
+
+//etudiant[1]
+/ /etudiant[last()]
+//etudiant[position()=2]
+//etudiant[position()<3]
+
+
+PARTIE : Combinaisons Logiques
+
+//etudiant[moyenne > 14 and age > 22]
+//etudiant[moyenne > 16 or age < 20]
+//etudiant[not(moyenne > 15)]
+
+
+PARTIE 6 : Navigation Avancée 
+
+//departement/etudiant/nom
+//etudiant/parent::departement
+//etudiant/ancestor::universite
+//etudiant/following-sibling::etudiant
+
+
+PARTIE 7 : Starts-with / Contains
+
+//etudiant[starts-with(nom, "D")]
+//etudiant[contains(nom, "a")]
+
+
+PARTIE 8 : Selection Complexe
+
+//departement[etudiant/moyenne > 16]
+//departement[count(etudiant) > 2]
+//departement[etudiant[age > 23]]
+
+
+
+
+
+

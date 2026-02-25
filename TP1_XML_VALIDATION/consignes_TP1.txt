@@ -1,0 +1,13 @@
+TP1 - XML / DTD / XSD
+
+OBJECTIFS :
+- Comprendre la structure XML
+- Valider avec DTD
+- Valider avec XSD
+
+TRAVAIL A FAIRE :
+1. Ajouter un second département.
+2. Ajouter un étudiant supplémentaire.
+3. Rendre moyenne optionnelle dans le DTD.
+4. Imposer age >= 18 dans le XSD.
+5. Créer un XML volontairement incorrect et expliquer l’erreur.

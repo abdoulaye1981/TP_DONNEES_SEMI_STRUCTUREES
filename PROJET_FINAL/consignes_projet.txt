@@ -1,0 +1,11 @@
+PROJET FINAL - INTEGRATION 
+
+OBJECTIF :
+Construire un système complet XML → Validation → Analyse → Transformation
+
+A FAIRE :
+1. Créer un XSD avancé (pattern matricule).
+2. Calculer moyenne générale (XQuery).
+3. Générer un rapport XML global.
+4. Transformer le rapport en HTML avec XSLT.
+5. Rédiger un court rapport explicatif.

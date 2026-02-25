@@ -1,0 +1,14 @@
+TP2 - XPath / XQuery / XSLT
+
+OBJECTIFS :
+- Naviguer dans XML
+- Filtrer
+- Trier
+- Transformer en HTML
+- Générer un nouveau XML
+
+TRAVAIL :
+1. Écrire 5 requêtes XPath avancées.
+2. Générer un rapport XQuery avec moyenne générale.
+3. Ajouter une mention automatique dans XSLT.
+4. Trier les étudiants par moyenne décroissante.
